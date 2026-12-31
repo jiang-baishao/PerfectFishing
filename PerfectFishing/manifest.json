@@ -1,0 +1,11 @@
+{
+  "Name": "连续完美钓鱼",
+  "Author": "Local",
+  "Version": "1.2.0",
+  "Description": "手持鱼竿面向水面，按 F6 开始或停止连续完美钓鱼。",
+  "UniqueID": "Local.PerfectFishing",
+  "EntryDll": "PerfectFishing.dll",
+  "MinimumApiVersion": "4.5.2",
+  "UpdateKeys": []
+}
+

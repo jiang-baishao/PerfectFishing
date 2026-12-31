@@ -1,0 +1,17 @@
+*.dll
+*.pdb
+*.zip
+*.bak
+*.tmp
+*.log
+config.json
+*.cmd
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+build/
+/.env*
+/使用说明.md
+/tests/inspect.ps1
