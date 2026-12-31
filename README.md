@@ -16,7 +16,9 @@
 2. 下载上方安装包并解压到游戏的 `Mods` 目录，确认 `Mods/PerfectFishing/` 下有 `manifest.json` 和 `PerfectFishing.dll`。
 3. 通过 SMAPI 启动游戏，进入存档后按 **F6**。部分笔记本需要按 **Fn + F6**。中途关闭自动钓鱼时，已抛出的一竿请手动收线。
 
-可独立使用，也可搭配 [鹈鹕镇随身机 ValleyPhone](https://github.com/jiang-baishao/ValleyPhone)。安装手机后，按 **F5** 打开「钓鱼」即可调整抛竿力度、预留体力和停竿时间。
+**手机联动（可选）**　[鹈鹕镇随身机 ValleyPhone 仓库](https://github.com/jiang-baishao/ValleyPhone) · [下载 ValleyPhone 1.4.0 安装包](https://github.com/jiang-baishao/ValleyPhone/releases/download/v1.4.0/ValleyPhone-1.4.0.zip)
+
+自动钓鱼可独立使用。想在游戏里调整设置，可将手机安装包解压到同一个 `Mods` 目录。进入存档后按 **F5** 打开手机，选择「钓鱼」即可调整抛竿力度、预留体力和停竿时间。
 
 单独安装时，可在首次运行并退出游戏后编辑 `Mods/PerfectFishing/config.json`。
 
